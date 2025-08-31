@@ -1,0 +1,8 @@
+{
+  "server ip":"127.0.0.1",
+  "server port":8888,
+  "k":10,
+  "p":1,
+  "n":1,
+  "filename":"word.txt"
+}
